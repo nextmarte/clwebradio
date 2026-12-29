@@ -6,7 +6,7 @@
     "excerpt": "Cobertura especial da Agência Senado / Rádio Senado sobre a cerimônia de posse presidencial em Brasília, com acesso popular no gramado do Congresso Nacional.",
     "cat": "Política Nacional",
     "cat_color": "red",
-    "image": "assets/news/post-2550.jpg",
+    "image": "/assets/news/post-2550.jpg",
     "img_pos": "center center",
     "link": "https://www.clwebradio.com/noticias/posse-presidencial-sera-pela-manha-com-publico-no-gramado-do-congresso-noticias/",
     "paragraphs": [
@@ -20,7 +20,7 @@
     "excerpt": "Pesquisa de dez anos reunida por Daniel Denucci resgata a memória de moradores de São Gonçalo que lutaram na Segunda Guerra Mundial.",
     "cat": "Cultura & Memória",
     "cat_color": "ochre",
-    "image": "assets/news/post-2544.jpg",
+    "image": "/assets/news/post-2544.jpg",
     "img_pos": "center center",
     "link": "https://www.clwebradio.com/noticias/memorias-goncalenses-da-segunda-guerra-ganham-livro/",
     "paragraphs": [
@@ -44,7 +44,7 @@
     "excerpt": "Liderança histórica dos povos originários e referência internacional na defesa da floresta e dos direitos indígenas.",
     "cat": "Direitos & Memória",
     "cat_color": "ochre",
-    "image": "assets/news/post-2540.jpeg",
+    "image": "/assets/news/post-2540.jpg",
     "img_pos": "center center",
     "link": "https://www.clwebradio.com/noticias/luto-cacique-raoni-simbolo-da-luta-pelos-povos-indigenas-morre-no-ms/",
     "paragraphs": [
@@ -58,7 +58,7 @@
     "excerpt": "Operação aeromédica da SOAer e do Samu-RJ realizou o transporte de emergência entre Búzios e o Hospital Estadual Alberto Torres, em São Gonçalo.",
     "cat": "Rio & São Gonçalo",
     "cat_color": "pine",
-    "image": "assets/news/post-2537.jpeg",
+    "image": "/assets/news/post-2537.jpg",
     "img_pos": "center center",
     "link": "https://www.clwebradio.com/noticias/inedito-acidentado-em-buzios-chega-em-30-minutos-de-helicoptero-em-sao-goncalo/",
     "paragraphs": [
@@ -76,7 +76,7 @@
     "excerpt": "Trabalhadores terceirizados de segurança, limpeza e higienização sofrem com atrasos de pagamento enquanto hospitais relatam falta de insumos.",
     "cat": "Saúde Pública",
     "cat_color": "red",
-    "image": "assets/news/post-2534.jpeg",
+    "image": "/assets/news/post-2534.jpg",
     "img_pos": "center center",
     "link": "https://www.clwebradio.com/noticias/crise-na-saude-estadual-atraso-de-pagamentos-paralisa-terceirizados-e-deixa-hospitais-sem-insumos-basicos/",
     "paragraphs": [
@@ -100,7 +100,7 @@
     "excerpt": "Artigo de opinião de Marlucio Luna analisa os rumos do governo federal, o pragmatismo político e os desafios da esquerda brasileira.",
     "cat": "Política Nacional",
     "cat_color": "red",
-    "image": "assets/news/post-2528.jpg",
+    "image": "/assets/news/post-2528.jpg",
     "img_pos": "center center",
     "link": "https://www.clwebradio.com/noticias/a-unica-verdade-e-a-realidade-o-pragmatismo-de-lula-e-os-limites-da-esquerda/",
     "paragraphs": [
@@ -126,7 +126,7 @@
     "excerpt": "Moradores e comerciantes da Avenida Maricá, no Rocha, em São Gonçalo, voltam a cobrar solução da concessionária para o desperdício de água potável.",
     "cat": "Rio & São Gonçalo",
     "cat_color": "pine",
-    "image": "assets/news/post-2525.jpg",
+    "image": "/assets/news/post-2525.jpg",
     "img_pos": "center center",
     "link": "https://www.clwebradio.com/noticias/vazamento-de-agua-limpa-persiste-no-rocha-e-moradores-cobram-resposta-da-aguas-do-rio/",
     "paragraphs": [
@@ -145,7 +145,7 @@
     "excerpt": "Familiares de pacientes atendidos na Clínica Municipal de Reabilitação, no Centro de São Gonçalo, relatam calor extremo e falta de climatização.",
     "cat": "Saúde Pública",
     "cat_color": "red",
-    "image": "assets/news/post-2522.jpeg",
+    "image": "/assets/news/post-2522.jpg",
     "img_pos": "center center",
     "link": "https://www.clwebradio.com/noticias/pacientes-denunciam-falta-de-ar-condicionado-e-calor-extremo-em-clinica-da-prefeitura-de-sao-goncalo/",
     "paragraphs": [
@@ -164,7 +164,7 @@
     "excerpt": "Educação, representação política e direitos territoriais avançaram nos últimos anos, mas o combate ao racismo e às desigualdades segue urgente.",
     "cat": "Direitos & Memória",
     "cat_color": "ochre",
-    "image": "assets/news/post-2519.jpeg",
+    "image": "/assets/news/post-2519.jpg",
     "img_pos": "center center",
     "link": "https://www.clwebradio.com/noticias/avancos-historicos-ampliam-as-conquistas-da-populacao-negra-mas-desigualdades-e-racismo-ainda-sao-desafios-para-o-brasil/",
     "paragraphs": [
