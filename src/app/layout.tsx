@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import { RadioProvider } from '@/components/RadioProvider';
+import { SiteFooter, SiteHeader } from '@/components/SiteShell';
 import './globals.css';
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
@@ -23,7 +25,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           rel="stylesheet"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        <RadioProvider>
+          <SiteHeader />
+          <main>{children}</main>
+          <SiteFooter />
+        </RadioProvider>
+      </body>
     </html>
   );
 }
