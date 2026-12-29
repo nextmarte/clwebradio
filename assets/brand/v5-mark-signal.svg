@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Censura Livre">
+  <title>Web Rádio Censura Livre — Monograma CL Claro (v5b)</title>
+  <!-- Versão vermelha limpa (zero poluição, máximo impacto) -->
+  <rect width="120" height="120" rx="18" fill="#C1121F" />
+  <path d="M84 36 A36 36 0 1 0 84 84"
+        fill="none"
+        stroke="#FAF8F4"
+        stroke-width="14"
+        stroke-linecap="butt" />
+  <!-- Tarja preta "censura" sendo aberta pela voz livre (ponto branco) -->
+  <rect x="52" y="54" width="52" height="12" fill="#0F0F10" />
+  <circle cx="60" cy="60" r="10" fill="#FAF8F4" />
+  <path d="M77 45 A22 22 0 0 1 77 75"
+        fill="none"
+        stroke="#FAF8F4"
+        stroke-width="5"
+        stroke-linecap="butt" />
+</svg>
